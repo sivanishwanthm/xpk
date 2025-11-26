@@ -82,6 +82,22 @@ XPK also supports the following [Google Cloud Storage solutions](./docs/usage/st
 
 Please read [`contributing.md`](./docs/contributing.md) for details on our code of conduct, and the process for submitting pull requests to us.
 
+## Link Checking
+
+This repository includes a script to check for broken links. To run the script, you will need to have `lychee` installed. You can install it with the following command:
+
+```bash
+cargo install lychee
+```
+
+Once you have `lychee` installed, you can run the script with the following command:
+
+```bash
+./check_links.sh
+```
+
+The script will create a file named `broken-link.csv`, which will contain a list of all the broken links found in the repository. If no broken links are found, the file will be empty.
+
 # License
 
 This project is licensed under the Apache License 2.0 - see the [`LICENSE`](./LICENSE) file for details
