@@ -147,3 +147,6 @@ xpkclusters/*
 
 # GitHub App credentials
 gha-creds-*.json
+
+# Broken links report
+broken_links.md
