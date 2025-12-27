@@ -1,0 +1,8 @@
+File,Broken URL,Error
+./docs/troubleshooting.md,https://deepreg.readthedocs.io/en/latest/logging.html#tensorflow-logging,"404: Rejected status code (this depends on your ""accept"" configuration): Not Found"
+./docs/usage/storage.md,https://cloud.google.com/managed-lustre,"404: Rejected status code (this depends on your ""accept"" configuration): Not Found"
+./docs/usage/tpu7x/recipes/flex_filestore_recipe.md,/docs/installation.md,"ERROR: Error building URL for ""/docs/installation.md"" (Attribute: Some(""href"")): Cannot convert path '/docs/installation.md' to a URI: To resolve root-relative links in local files, provide a root dir"
+./docs/usage/tpu7x/recipes/flex_lustre_recipe.md,/docs/installation.md,"ERROR: Error building URL for ""/docs/installation.md"" (Attribute: Some(""href"")): Cannot convert path '/docs/installation.md' to a URI: To resolve root-relative links in local files, provide a root dir"
+./docs/usage/tpu7x/recipes/reservation_gcs_bucket_recipe.md,/docs/installation.md,"ERROR: Error building URL for ""/docs/installation.md"" (Attribute: Some(""href"")): Cannot convert path '/docs/installation.md' to a URI: To resolve root-relative links in local files, provide a root dir"
+./docs/usage/tpu7x/workloads.md,file:///app/docs/examples/nccl/nccl.md,ERROR: Cannot find file: File not found. Check if file exists and path is correct
+./xpk-notebooks.md,https://github.com/google/maxtext/tree/main/MaxText/configs#create-a-custom-mtu-network,"404: Rejected status code (this depends on your ""accept"" configuration): Not Found"
